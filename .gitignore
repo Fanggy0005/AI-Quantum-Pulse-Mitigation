@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+ppo_3qubit_pulse_v2.zip
